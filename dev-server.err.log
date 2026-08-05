@@ -1,0 +1,670 @@
+[2m11:38:19 pm[22m [33m[1m[vite][22m[39m [33m[2m(rsc)[22m[39m [33mwarning: client component dependency is inconsistently optimized. It's recommended to add the dependency to 'optimizeDeps.exclude'.[39m
+  Plugin: [35mrsc:use-client[39m
+  File: [36mC:/Users/gyanr/OneDrive/Desktop/iiiii/node_modules/vinext/dist/shims/internal/app-prefetch-fetch-queue.js?v=b4788d7f[39m
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m11:43:25 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mInvalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+[2m11:43:25 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mInvalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+[2m11:43:25 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTypeError: Cannot read properties of null (reading 'useContext')
+    at exports.useContext (http://localhost:3000/node_modules/.vite/deps/react.js?v=157d3661:706:22)
+    at usePresence (http://localhost:3000/node_modules/.vite/deps/framer-motion.js?v=da7a51d7:9683:46)
+    at AnimatePresence (http://localhost:3000/node_modules/.vite/deps/framer-motion.js?v=da7a51d7:9769:42)
+    at Object.react_stack_bottom_frame (http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=44b6224a:12868:12)
+    at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=44b6224a:4213:19)
+    at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=44b6224a:5569:16)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=44b6224a:6140:20)
+    at runWithFiberInDEV (http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=44b6224a:851:66)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=44b6224a:8429:92)
+    at workLoopSync (http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=44b6224a:8325:37)
+[2m11:43:25 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in a React component:
+
+    at AnimatePresence (http://localhost:3000/node_modules/.vite/deps/framer-motion.js?v=da7a51d7:9768:26)
+    at div (<anonymous>)
+    at section (<anonymous>)
+    at div (<anonymous>)
+    at main (<anonymous>)
+    at TeacherApp (http://localhost:3000/app/teacher-app.tsx?t=1785953599096:32:30)
+    at FeeFlowLanding (http://localhost:3000/app/tuition-pro-landing.tsx:11:42)
+    at PageInvoker [Server] (<anonymous>)
+    at AwaitAppRenderDependencies [Server] (<anonymous>)
+    at BfcacheSlotBoundary (http://localhost:3000/node_modules/vinext/dist/shims/slot.js?v=44b6224a:140:32)
+    at Slot (http://localhost:3000/node_modules/vinext/dist/shims/slot.js?v=44b6224a:190:17)
+    at LayoutSegmentProvider (http://localhost:3000/node_modules/vinext/dist/shims/layout-segment-context.js?v=44b6224a:41:34)
+    at RedirectErrorBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:63:3)
+    at RedirectBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:97:29)
+    at AppRouterScrollTargetInner (http://localhost:3000/node_modules/vinext/dist/shims/app-router-scroll.js?v=44b6224a:83:34)
+    at AppRouterScrollTarget (http://localhost:3000/node_modules/vinext/dist/shims/app-router-scroll.js?v=44b6224a:135:34)
+    at Children (http://localhost:3000/node_modules/vinext/dist/shims/slot.js?v=44b6224a:221:17)
+    at body (<anonymous>)
+    at html (<anonymous>)
+    at RootLayout [Server] (<anonymous>)
+    at default (about://React/Server/C:/Users/gyanr/OneDrive/Desktop/iiiii/app/layout.tsx?1:95:26)
+    at default (about://React/Server/C:/Users/gyanr/OneDrive/Desktop/iiiii/app/layout.tsx?1:95:26)
+    at BfcacheSlotBoundary (http://localhost:3000/node_modules/vinext/dist/shims/slot.js?v=44b6224a:140:32)
+    at Slot (http://localhost:3000/node_modules/vinext/dist/shims/slot.js?v=44b6224a:190:17)
+    at LayoutSegmentProvider (http://localhost:3000/node_modules/vinext/dist/shims/layout-segment-context.js?v=44b6224a:41:34)
+    at ErrorBoundaryInner (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:107:3)
+    at ErrorBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:159:26)
+    at ErrorBoundaryInner (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:107:3)
+    at GlobalErrorBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:167:32)
+    at BfcacheSlotBoundary (http://localhost:3000/node_modules/vinext/dist/shims/slot.js?v=44b6224a:140:32)
+    at Slot (http://localhost:3000/node_modules/vinext/dist/shims/slot.js?v=44b6224a:190:17)
+    at NavigationCommitSignal (http://localhost:3000/node_modules/vinext/dist/server/app-browser-navigation-controller.js?v=44b6224a:232:36)
+    at RedirectErrorBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:63:3)
+    at RedirectBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:97:29)
+    at AppRouterRedirectBridge (http://localhost:3000/node_modules/vinext/dist/server/app-browser-entry.js?v=44b6224a:475:36)
+    at DevRecoveryBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:313:3)
+    at AppRouterScrollCommitProvider (http://localhost:3000/node_modules/vinext/dist/shims/app-router-scroll.js?v=44b6224a:129:42)
+    at ErrorBoundaryInner (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:107:3)
+    at GlobalErrorBoundary (http://localhost:3000/node_modules/vinext/dist/shims/error-boundary.js?v=44b6224a:167:32)
+    at BrowserRoot (http://localhost:3000/node_modules/vinext/dist/server/app-browser-entry.js?v=44b6224a:501:24)
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m12:05:27 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL expires in -1970s, should have been closer to 3600s
+[2m12:05:27 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL was issued over 120s ago, URL could be stale 1785949358 1785952958 1785954928
+[2m12:05:27 am[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Children>
+      <AppRouterScrollTarget>
+        <AppRouterScrollTargetInner commitId={0}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary>
+              <LayoutSegmentProvider providerId="page:/" segmentMap={{children:[...]}}>
+                <Slot id="page:/">
+                  <BfcacheSlotBoundary id="page:/" content={<Context>}>
+                    <AwaitAppRenderDependencies>
+                      <PageInvoker>
+                        <FeeFlowLanding>
+                          <main className="min-h-scre...">
+                            <section className="relative m...">
+                              <div
+                                className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circl..."
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="relative mt-6 text-center"
+-                               bis_skin_checked="1"
+                              >
+                                <motion.div initial={{scale:0.8, ...}} animate={{scale:1,opacity:1}} ...>
+                                  <div
+                                    className="mx-auto flex size-20 items-center justify-center rounded-[24px] bg-grad..."
+                                    style={{opacity:0,transform:"scale(0.8)"}}
+                                    ref={function}
+-                                   bis_skin_checked="1"
+                                  >
+                                ...
+                              <motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} ...>
+                                <div
+                                  className="relative mt-7 rounded-3xl bg-white p-5 shadow-2xl shadow-slate-900/5 ring..."
+                                  style={{opacity:0,transform:"translateY..."}}
+                                  ref={function}
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="mb-5 flex items-start justify-between gap-4"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  <div
+                                    className="relative mb-5 grid grid-cols-2 rounded-2xl bg-slate-100 p-1"
+-                                   bis_skin_checked="1"
+                                  >
+                                  ...
+                              <AnimatePresence>
+                              <div
+                                className="mt-auto pt-6 text-center text-[0.68rem] font-bold text-slate-400"
+-                               bis_skin_checked="1"
+                              >
+                                <Eye>
+                                <div
+                                  className="mt-3 flex items-center justify-center gap-4 text-indigo-600"
+-                                 bis_skin_checked="1"
+                                >
+
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m12:33:28 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL expires in -3651s, should have been closer to 3600s
+[2m12:33:28 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL was issued over 120s ago, URL could be stale 1785949358 1785952958 1785956609
+[2m12:33:28 am[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Children>
+      <AppRouterScrollTarget>
+        <AppRouterScrollTargetInner commitId={0}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary>
+              <LayoutSegmentProvider providerId="page:/" segmentMap={{children:[...]}}>
+                <Slot id="page:/">
+                  <BfcacheSlotBoundary id="page:/" content={<Context>}>
+                    <AwaitAppRenderDependencies>
+                      <PageInvoker>
+                        <FeeFlowLanding>
+                          <main className="min-h-scre...">
+                            <section className="relative m...">
+                              <div
+                                className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circl..."
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="relative mt-6 text-center"
+-                               bis_skin_checked="1"
+                              >
+                                <motion.div initial={{scale:0.8, ...}} animate={{scale:1,opacity:1}} ...>
+                                  <div
+                                    className="mx-auto flex size-20 items-center justify-center rounded-[24px] bg-grad..."
+                                    style={{opacity:0,transform:"scale(0.8)"}}
+                                    ref={function}
+-                                   bis_skin_checked="1"
+                                  >
+                                ...
+                              <motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} ...>
+                                <div
+                                  className="relative mt-7 rounded-3xl bg-white p-5 shadow-2xl shadow-slate-900/5 ring..."
+                                  style={{opacity:0,transform:"translateY..."}}
+                                  ref={function}
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="mb-5 flex items-start justify-between gap-4"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  <div
+                                    className="relative mb-5 grid grid-cols-2 rounded-2xl bg-slate-100 p-1"
+-                                   bis_skin_checked="1"
+                                  >
+                                  <motion.button>
+                                  <div
+                                    className="relative my-4 flex items-center justify-center"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="w-full border-t border-slate-100"
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  ...
+                              ...
+
+[2m12:33:41 am[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Children>
+      <AppRouterScrollTarget>
+        <AppRouterScrollTargetInner commitId={0}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary>
+              <LayoutSegmentProvider providerId="page:/" segmentMap={{children:[...]}}>
+                <Slot id="page:/">
+                  <BfcacheSlotBoundary id="page:/" content={<Context>}>
+                    <AwaitAppRenderDependencies>
+                      <PageInvoker>
+                        <FeeFlowLanding>
+                          <main className="min-h-scre...">
+                            <section className="relative m...">
+                              <div
+                                className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circl..."
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="relative mt-6 text-center"
+-                               bis_skin_checked="1"
+                              >
+                                <motion.div initial={{scale:0.8, ...}} animate={{scale:1,opacity:1}} ...>
+                                  <div
+                                    className="mx-auto flex size-20 items-center justify-center rounded-[24px] bg-grad..."
+                                    style={{opacity:0,transform:"scale(0.8)"}}
+                                    ref={function}
+-                                   bis_skin_checked="1"
+                                  >
+                                ...
+                              <motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} ...>
+                                <div
+                                  className="relative mt-7 rounded-3xl bg-white p-5 shadow-2xl shadow-slate-900/5 ring..."
+                                  style={{opacity:0,transform:"translateY..."}}
+                                  ref={function}
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="mb-5 flex items-start justify-between gap-4"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  <div
+                                    className="relative mb-5 grid grid-cols-2 rounded-2xl bg-slate-100 p-1"
+-                                   bis_skin_checked="1"
+                                  >
+                                  <motion.button>
+                                  <div
+                                    className="relative my-4 flex items-center justify-center"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="w-full border-t border-slate-100"
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  ...
+                              ...
+
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:41:41 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:41:43 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:42:14 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:42:39 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL expires in -4201s, should have been closer to 3600s
+[2m12:42:39 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL was issued over 120s ago, URL could be stale 1785949358 1785952958 1785957159
+[2m12:42:39 am[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Children>
+      <AppRouterScrollTarget>
+        <AppRouterScrollTargetInner commitId={0}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary>
+              <LayoutSegmentProvider providerId="page:/" segmentMap={{children:[...]}}>
+                <Slot id="page:/">
+                  <BfcacheSlotBoundary id="page:/" content={<Context>}>
+                    <AwaitAppRenderDependencies>
+                      <PageInvoker>
+                        <FeeFlowLanding>
+                          <main className="min-h-scre...">
+                            <section className="relative m...">
+                              <div
+                                className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circl..."
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="relative mt-6 text-center"
+-                               bis_skin_checked="1"
+                              >
+                                <motion.div initial={{scale:0.8, ...}} animate={{scale:1,opacity:1}} ...>
+                                  <div
+                                    className="mx-auto flex size-20 items-center justify-center rounded-[24px] bg-grad..."
+                                    style={{opacity:0,transform:"scale(0.8)"}}
+                                    ref={function}
+-                                   bis_skin_checked="1"
+                                  >
+                                ...
+                              <motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} ...>
+                                <div
+                                  className="relative mt-7 rounded-3xl bg-white p-5 shadow-2xl shadow-slate-900/5 ring..."
+                                  style={{opacity:0,transform:"translateY..."}}
+                                  ref={function}
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="mb-5 flex items-start justify-between gap-4"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  <div
+                                    className="relative mb-5 grid grid-cols-2 rounded-2xl bg-slate-100 p-1"
+-                                   bis_skin_checked="1"
+                                  >
+                                  <motion.button>
+                                  <div
+                                    className="relative my-4 flex items-center justify-center"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="w-full border-t border-slate-100"
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  ...
+                              ...
+
+[2m12:42:40 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m12:43:16 am[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Children>
+      <AppRouterScrollTarget>
+        <AppRouterScrollTargetInner commitId={0}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary>
+              <LayoutSegmentProvider providerId="page:/" segmentMap={{children:[...]}}>
+                <Slot id="page:/">
+                  <BfcacheSlotBoundary id="page:/" content={<Context>}>
+                    <AwaitAppRenderDependencies>
+                      <PageInvoker>
+                        <FeeFlowLanding>
+                          <main className="min-h-scre...">
+                            <section className="relative m...">
+                              <div
+                                className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circl..."
+-                               bis_skin_checked="1"
+                              >
+                              <div
+                                className="relative mt-6 text-center"
+-                               bis_skin_checked="1"
+                              >
+                                <motion.div initial={{scale:0.8, ...}} animate={{scale:1,opacity:1}} ...>
+                                  <div
+                                    className="mx-auto flex size-20 items-center justify-center rounded-[24px] bg-grad..."
+                                    style={{opacity:0,transform:"scale(0.8)"}}
+                                    ref={function}
+-                                   bis_skin_checked="1"
+                                  >
+                                ...
+                              <motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} ...>
+                                <div
+                                  className="relative mt-7 rounded-3xl bg-white p-5 shadow-2xl shadow-slate-900/5 ring..."
+                                  style={{opacity:0,transform:"translateY..."}}
+                                  ref={function}
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="mb-5 flex items-start justify-between gap-4"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  <div
+                                    className="relative mb-5 grid grid-cols-2 rounded-2xl bg-slate-100 p-1"
+-                                   bis_skin_checked="1"
+                                  >
+                                  <motion.button>
+                                  <div
+                                    className="relative my-4 flex items-center justify-center"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="w-full border-t border-slate-100"
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  ...
+                              ...
+
+[2m12:43:49 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:44:17 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:44:20 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:45:05 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:45:06 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:45:09 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:45:09 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:45:27 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:45:28 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:46:41 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:46:46 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m12:47:38 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:47:57 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+[2m12:47:59 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m12:49:08 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mError fetching subscription from Supabase: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Could not find the table 'public.feeflow_subscriptions' in the schema cache
+Supabase feeflow_subscriptions insert fallback: Error: internal error; reference = o1e4eiv2qvrqfh0an7e017nv
+[2m12:53:51 am[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Children>
+      <AppRouterScrollTarget>
+        <AppRouterScrollTargetInner commitId={0}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary>
+              <LayoutSegmentProvider providerId="page:/" segmentMap={{children:[...]}}>
+                <Slot id="page:/">
+                  <BfcacheSlotBoundary id="page:/" content={<Context>}>
+                    <AwaitAppRenderDependencies>
+                      <PageInvoker>
+                        <FeeFlowLanding>
+                          <main className="min-h-scre...">
+                            <section className="relative m...">
+                              <div
+                                className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circl..."
+-                               bis_skin_checked="1"
+                              >
+                              <div
+-                               bis_skin_checked="1"
+                              >
+                                <div
+                                  className="relative mt-6 text-center"
+-                                 bis_skin_checked="1"
+                                >
+                                  <motion.div initial={{scale:0.8, ...}} animate={{scale:1,opacity:1}} ...>
+                                    <div
+                                      className="mx-auto flex size-20 items-center justify-center rounded-[24px] bg-gr..."
+                                      style={{opacity:0,transform:"scale(0.8)"}}
+                                      ref={function}
+-                                     bis_skin_checked="1"
+                                    >
+                                  ...
+                                <motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} ...>
+                                  <div
+                                    className="relative mt-7 rounded-3xl bg-white p-5 shadow-2xl shadow-slate-900/5 ri..."
+                                    style={{opacity:0,transform:"translateY..."}}
+                                    ref={function}
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="mb-5 flex items-start justify-between gap-4"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+-                                       bis_skin_checked="1"
+                                      >
+                                      ...
+                                    <div
+                                      className="relative mb-5 grid grid-cols-2 rounded-2xl bg-slate-100 p-1"
+-                                     bis_skin_checked="1"
+                                    >
+                                    <motion.button>
+                                    <div
+                                      className="relative my-4 flex items-center justify-center"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="w-full border-t border-slate-100"
+-                                       bis_skin_checked="1"
+                                      >
+                                      ...
+                                    ...
+                              <div
+                                className="mt-8 text-center pb-2"
+-                               bis_skin_checked="1"
+                              >
+                              ...
+
+[2m12:53:51 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL expires in -4874s, should have been closer to 3600s
+[2m12:53:51 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m@supabase/gotrue-js: Session as retrieved from URL was issued over 120s ago, URL could be stale 1785949358 1785952958 1785957832
+[2m12:53:51 am[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Children>
+      <AppRouterScrollTarget>
+        <AppRouterScrollTargetInner commitId={0}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary>
+              <LayoutSegmentProvider providerId="page:/" segmentMap={{children:[...]}}>
+                <Slot id="page:/">
+                  <BfcacheSlotBoundary id="page:/" content={<Context>}>
+                    <AwaitAppRenderDependencies>
+                      <PageInvoker>
+                        <FeeFlowLanding>
+                          <main className="min-h-scre...">
+                            <section className="relative m...">
+                              <div
+                                className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circl..."
+-                               bis_skin_checked="1"
+                              >
+                              <div
+-                               bis_skin_checked="1"
+                              >
+                                <div
+                                  className="relative mt-6 text-center"
+-                                 bis_skin_checked="1"
+                                >
+                                  <motion.div initial={{scale:0.8, ...}} animate={{scale:1,opacity:1}} ...>
+                                    <div
+                                      className="mx-auto flex size-20 items-center justify-center rounded-[24px] bg-gr..."
+                                      style={{opacity:0,transform:"scale(0.8)"}}
+                                      ref={function}
+-                                     bis_skin_checked="1"
+                                    >
+                                  ...
+                                <motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} ...>
+                                  <div
+                                    className="relative mt-7 rounded-3xl bg-white p-5 shadow-2xl shadow-slate-900/5 ri..."
+                                    style={{opacity:0,transform:"translateY..."}}
+                                    ref={function}
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="mb-5 flex items-start justify-between gap-4"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+-                                       bis_skin_checked="1"
+                                      >
+                                      ...
+                                    <div
+                                      className="relative mb-5 grid grid-cols-2 rounded-2xl bg-slate-100 p-1"
+-                                     bis_skin_checked="1"
+                                    >
+                                    <motion.button>
+                                    <div
+                                      className="relative my-4 flex items-center justify-center"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="w-full border-t border-slate-100"
+-                                       bis_skin_checked="1"
+                                      >
+                                      ...
+                                    ...
+                              <div
+                                className="mt-8 text-center pb-2"
+-                               bis_skin_checked="1"
+                              >
+                              ...
+
